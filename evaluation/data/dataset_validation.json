@@ -1,0 +1,310 @@
+{
+  "total_queries": 48,
+  "queries_per_slice": {
+    "exact_title": 12,
+    "semantic_paraphrase": 12,
+    "multi_skill": 12,
+    "seniority_work_mode": 12
+  },
+  "total_judgments": 62112,
+  "unique_job_ids": 1294,
+  "duplicate_query_job_pairs": 0,
+  "invalid_job_ids": 0,
+  "relevance_distribution": {
+    "0": 57487,
+    "1": 2758,
+    "2": 1867
+  },
+  "per_query": {
+    "Q001": {
+      "irrelevant": 1131,
+      "partially_relevant": 101,
+      "highly_relevant": 62,
+      "relevant": 163
+    },
+    "Q002": {
+      "irrelevant": 1167,
+      "partially_relevant": 87,
+      "highly_relevant": 40,
+      "relevant": 127
+    },
+    "Q003": {
+      "irrelevant": 1177,
+      "partially_relevant": 68,
+      "highly_relevant": 49,
+      "relevant": 117
+    },
+    "Q004": {
+      "irrelevant": 1134,
+      "partially_relevant": 104,
+      "highly_relevant": 56,
+      "relevant": 160
+    },
+    "Q005": {
+      "irrelevant": 1181,
+      "partially_relevant": 78,
+      "highly_relevant": 35,
+      "relevant": 113
+    },
+    "Q006": {
+      "irrelevant": 1161,
+      "partially_relevant": 87,
+      "highly_relevant": 46,
+      "relevant": 133
+    },
+    "Q007": {
+      "irrelevant": 1187,
+      "partially_relevant": 79,
+      "highly_relevant": 28,
+      "relevant": 107
+    },
+    "Q008": {
+      "irrelevant": 1178,
+      "partially_relevant": 67,
+      "highly_relevant": 49,
+      "relevant": 116
+    },
+    "Q009": {
+      "irrelevant": 1187,
+      "partially_relevant": 70,
+      "highly_relevant": 37,
+      "relevant": 107
+    },
+    "Q010": {
+      "irrelevant": 1237,
+      "partially_relevant": 33,
+      "highly_relevant": 24,
+      "relevant": 57
+    },
+    "Q011": {
+      "irrelevant": 1247,
+      "partially_relevant": 26,
+      "highly_relevant": 21,
+      "relevant": 47
+    },
+    "Q012": {
+      "irrelevant": 1247,
+      "partially_relevant": 19,
+      "highly_relevant": 28,
+      "relevant": 47
+    },
+    "Q013": {
+      "irrelevant": 1131,
+      "partially_relevant": 88,
+      "highly_relevant": 75,
+      "relevant": 163
+    },
+    "Q014": {
+      "irrelevant": 1167,
+      "partially_relevant": 57,
+      "highly_relevant": 70,
+      "relevant": 127
+    },
+    "Q015": {
+      "irrelevant": 1177,
+      "partially_relevant": 55,
+      "highly_relevant": 62,
+      "relevant": 117
+    },
+    "Q016": {
+      "irrelevant": 1134,
+      "partially_relevant": 92,
+      "highly_relevant": 68,
+      "relevant": 160
+    },
+    "Q017": {
+      "irrelevant": 1181,
+      "partially_relevant": 53,
+      "highly_relevant": 60,
+      "relevant": 113
+    },
+    "Q018": {
+      "irrelevant": 1161,
+      "partially_relevant": 69,
+      "highly_relevant": 64,
+      "relevant": 133
+    },
+    "Q019": {
+      "irrelevant": 1187,
+      "partially_relevant": 54,
+      "highly_relevant": 53,
+      "relevant": 107
+    },
+    "Q020": {
+      "irrelevant": 1178,
+      "partially_relevant": 51,
+      "highly_relevant": 65,
+      "relevant": 116
+    },
+    "Q021": {
+      "irrelevant": 1187,
+      "partially_relevant": 55,
+      "highly_relevant": 52,
+      "relevant": 107
+    },
+    "Q022": {
+      "irrelevant": 1237,
+      "partially_relevant": 0,
+      "highly_relevant": 57,
+      "relevant": 57
+    },
+    "Q023": {
+      "irrelevant": 1247,
+      "partially_relevant": 0,
+      "highly_relevant": 47,
+      "relevant": 47
+    },
+    "Q024": {
+      "irrelevant": 1247,
+      "partially_relevant": 0,
+      "highly_relevant": 47,
+      "relevant": 47
+    },
+    "Q025": {
+      "irrelevant": 1146,
+      "partially_relevant": 83,
+      "highly_relevant": 65,
+      "relevant": 148
+    },
+    "Q026": {
+      "irrelevant": 1177,
+      "partially_relevant": 72,
+      "highly_relevant": 45,
+      "relevant": 117
+    },
+    "Q027": {
+      "irrelevant": 1187,
+      "partially_relevant": 64,
+      "highly_relevant": 43,
+      "relevant": 107
+    },
+    "Q028": {
+      "irrelevant": 895,
+      "partially_relevant": 336,
+      "highly_relevant": 63,
+      "relevant": 399
+    },
+    "Q029": {
+      "irrelevant": 1115,
+      "partially_relevant": 140,
+      "highly_relevant": 39,
+      "relevant": 179
+    },
+    "Q030": {
+      "irrelevant": 905,
+      "partially_relevant": 350,
+      "highly_relevant": 39,
+      "relevant": 389
+    },
+    "Q031": {
+      "irrelevant": 1200,
+      "partially_relevant": 48,
+      "highly_relevant": 46,
+      "relevant": 94
+    },
+    "Q032": {
+      "irrelevant": 1086,
+      "partially_relevant": 122,
+      "highly_relevant": 86,
+      "relevant": 208
+    },
+    "Q033": {
+      "irrelevant": 1194,
+      "partially_relevant": 60,
+      "highly_relevant": 40,
+      "relevant": 100
+    },
+    "Q034": {
+      "irrelevant": 1237,
+      "partially_relevant": 0,
+      "highly_relevant": 57,
+      "relevant": 57
+    },
+    "Q035": {
+      "irrelevant": 1247,
+      "partially_relevant": 0,
+      "highly_relevant": 47,
+      "relevant": 47
+    },
+    "Q036": {
+      "irrelevant": 1247,
+      "partially_relevant": 0,
+      "highly_relevant": 47,
+      "relevant": 47
+    },
+    "Q037": {
+      "irrelevant": 1277,
+      "partially_relevant": 9,
+      "highly_relevant": 8,
+      "relevant": 17
+    },
+    "Q038": {
+      "irrelevant": 1273,
+      "partially_relevant": 15,
+      "highly_relevant": 6,
+      "relevant": 21
+    },
+    "Q039": {
+      "irrelevant": 1287,
+      "partially_relevant": 3,
+      "highly_relevant": 4,
+      "relevant": 7
+    },
+    "Q040": {
+      "irrelevant": 1281,
+      "partially_relevant": 9,
+      "highly_relevant": 4,
+      "relevant": 13
+    },
+    "Q041": {
+      "irrelevant": 1290,
+      "partially_relevant": 3,
+      "highly_relevant": 1,
+      "relevant": 4
+    },
+    "Q042": {
+      "irrelevant": 1280,
+      "partially_relevant": 7,
+      "highly_relevant": 7,
+      "relevant": 14
+    },
+    "Q043": {
+      "irrelevant": 1287,
+      "partially_relevant": 6,
+      "highly_relevant": 1,
+      "relevant": 7
+    },
+    "Q044": {
+      "irrelevant": 1269,
+      "partially_relevant": 16,
+      "highly_relevant": 9,
+      "relevant": 25
+    },
+    "Q045": {
+      "irrelevant": 1274,
+      "partially_relevant": 14,
+      "highly_relevant": 6,
+      "relevant": 20
+    },
+    "Q046": {
+      "irrelevant": 1287,
+      "partially_relevant": 4,
+      "highly_relevant": 3,
+      "relevant": 7
+    },
+    "Q047": {
+      "irrelevant": 1289,
+      "partially_relevant": 3,
+      "highly_relevant": 2,
+      "relevant": 5
+    },
+    "Q048": {
+      "irrelevant": 1289,
+      "partially_relevant": 1,
+      "highly_relevant": 4,
+      "relevant": 5
+    }
+  },
+  "queries_with_no_highly_relevant_jobs": [],
+  "catalog_sha256": "d61a8839136ce6062c28ec7b6d8618b65086306d5ed5f02e26c06d0cb886a785"
+}

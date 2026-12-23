@@ -1,0 +1,20 @@
+services:
+  db:
+    ports: !override
+      - "127.0.0.1:5434:5432"
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.mac
+    ports: !override
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - huggingface_cache:/root/.cache/huggingface
+
+  adminer:
+    ports: !override
+      - "127.0.0.1:18082:8080"
+
+volumes:
+  huggingface_cache:

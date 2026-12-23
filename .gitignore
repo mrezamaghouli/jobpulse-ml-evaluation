@@ -1,0 +1,43 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.auth/
+.ssh/
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime and temporary files
+*.log
+*.bak
+*.dump
+*.backup
+*.sqlite3
+frontend/index.backup.html
+backups/
+exports/
+storage/
+logs/
+
+# Evaluation outputs
+evaluation/results/
+evaluation/artifacts/
+
+# Model caches
+.cache/
+huggingface_cache/
+models/

@@ -1,0 +1,49 @@
+query_id,slice,query
+Q001,exact_title,Machine Learning Engineer
+Q002,exact_title,NLP Engineer
+Q003,exact_title,MLOps Engineer
+Q004,exact_title,Python Backend Developer
+Q005,exact_title,Data Engineer
+Q006,exact_title,Product Data Scientist
+Q007,exact_title,React Developer
+Q008,exact_title,Site Reliability Engineer
+Q009,exact_title,Java Software Engineer
+Q010,exact_title,Registered Nurse
+Q011,exact_title,Staff Accountant
+Q012,exact_title,Content Marketing Manager
+Q013,semantic_paraphrase,Investigate unstable training runs and leakage in predictive systems
+Q014,semantic_paraphrase,Answer questions using company documents
+Q015,semantic_paraphrase,Automate approval and retraining of deployed models
+Q016,semantic_paraphrase,Improve sluggish relational database requests
+Q017,semantic_paraphrase,Catch malformed records before reporting
+Q018,semantic_paraphrase,Estimate future demand with uncertainty
+Q019,semantic_paraphrase,Make websites usable with a keyboard and faster to load
+Q020,semantic_paraphrase,Investigate outages and prevent repeat failures
+Q021,semantic_paraphrase,Find race conditions in live applications
+Q022,semantic_paraphrase,Evaluate patient needs and revise treatment plans
+Q023,semantic_paraphrase,Balance financial accounts and assist auditors
+Q024,semantic_paraphrase,Produce customer articles and email publications
+Q025,multi_skill,Jobs requiring PyTorch and model evaluation
+Q026,multi_skill,Jobs requiring Transformers and vector search
+Q027,multi_skill,Jobs requiring Docker and MLflow
+Q028,multi_skill,Jobs requiring Python and PostgreSQL
+Q029,multi_skill,Jobs requiring Spark and Airflow
+Q030,multi_skill,Jobs requiring Python and causal inference
+Q031,multi_skill,Jobs requiring React and TypeScript
+Q032,multi_skill,Jobs requiring Terraform and Kubernetes
+Q033,multi_skill,Jobs requiring Java and automated testing
+Q034,multi_skill,Jobs requiring patient assessment and infection control
+Q035,multi_skill,Jobs requiring bookkeeping and financial reporting
+Q036,multi_skill,Jobs requiring copywriting and campaign planning
+Q037,seniority_work_mode,remote senior Machine Learning Engineer
+Q038,seniority_work_mode,hybrid associate NLP Engineer
+Q039,seniority_work_mode,remote entry level MLOps Engineer
+Q040,seniority_work_mode,onsite senior Python Backend Developer
+Q041,seniority_work_mode,hybrid director Data Engineer
+Q042,seniority_work_mode,remote associate Product Data Scientist
+Q043,seniority_work_mode,onsite entry level React Developer
+Q044,seniority_work_mode,remote senior Site Reliability Engineer
+Q045,seniority_work_mode,hybrid associate Java Software Engineer
+Q046,seniority_work_mode,remote senior Registered Nurse
+Q047,seniority_work_mode,onsite associate Staff Accountant
+Q048,seniority_work_mode,hybrid entry level Content Marketing Manager
